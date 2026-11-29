@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" width="260" height="70">
+  <defs>
+    <style>
+      .bol-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <!-- Background Card -->
+  <rect x="1" y="1" width="258" height="68" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Barcode / Boleto Blue Emblem -->
+  <rect x="14" y="15" width="40" height="40" rx="6" fill="#1e3a8a"/>
+  <g transform="translate(20, 23)">
+    <!-- Barcode lines -->
+    <rect x="0" y="0" width="3" height="24" fill="#ffffff"/>
+    <rect x="5" y="0" width="2" height="24" fill="#ffffff"/>
+    <rect x="9" y="0" width="4" height="24" fill="#ffffff"/>
+    <rect x="15" y="0" width="2" height="24" fill="#ffffff"/>
+    <rect x="19" y="0" width="3" height="24" fill="#ffffff"/>
+    <rect x="24" y="0" width="4" height="24" fill="#ffffff"/>
+  </g>
+
+  <!-- Boleto Typography -->
+  <text x="64" y="33" class="bol-text" font-size="14.5" font-weight="900" fill="#1e3a8a" letter-spacing="0.2">BOLETO BANCÁRIO</text>
+  <text x="64" y="49" class="bol-text" font-size="10.5" font-weight="700" fill="#64748b" letter-spacing="0.2">Faturamento PJ a Prazo</text>
+</svg>

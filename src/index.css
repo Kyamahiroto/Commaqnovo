@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Ubuntu', 'Poppins', sans-serif;
+}

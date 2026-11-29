@@ -1,0 +1,25 @@
+/*
+Theme Name: Com Máquinas - Peças Pesadas & Tratores
+Theme URI: https://commaquinas.com.br
+Author: Com Máquinas & Gestoron
+Author URI: https://commaquinas.com.br
+Description: Tema profissional completo para distribuidora de peças de reposição para máquinas pesadas, tratores e linha amarela. Página própria de autenticação (minha conta e cadastro completo), catálogo com filtros rápidos, fotos e vídeo aéreo da sede.
+Version: 1.4.3
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: com-maquinas
+*/
+
+/* Reset & Base Styles */
+body {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Ubuntu', 'Poppins', sans-serif;
+}
